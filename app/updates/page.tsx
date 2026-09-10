@@ -62,6 +62,7 @@ const timelineItems: TimelineItem[] = [
       { name: '(Commercial cum Residential) Feasibility Report for Jai Jawan CHS at P.01, S.17, Vashi', url: '/docs/Commercial_cum_Residential_Feasibility_Report_for_Jai_Jawan_CHS.pdf' },
       { name: '(Commercial) Feasibility Report for Jai Jawan CHS at P.01, S.17, Vashi', url: '/docs/Commercial_Feasibility_Report_for_Jai_Jawan_CHS_at_P_01,_S_17,_Vashi.pdf' },
       { name: '(Self-Redevelopment) Feasibility Report for Jai Jawan CHS at P.01, S.17, Vashi', url: '/docs/Self_Redevelopment_Feasibility_Report_for_Jai_Jawan_CHS_at_P_01.pdf' },
+      { name: 'R1 Design - Conceptual Design Presentation for Jai Jawan CHS at P.01, S.17, Vashi', url: '/docs/R1-Design_-_Jai_Jawan_CHS_at_P_01__S_17__Vashi.pdf' },
     ],
   },
   { id: 7, step: 7, title: 'Draft Tender Inviting Developer', description: 'Draft tender prepared to invite developers.' },
