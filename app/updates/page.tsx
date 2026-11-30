@@ -56,10 +56,10 @@ const timelineItems: TimelineItem[] = [
     id: 6, step: 6,
     title: 'Feasibility Report',
     description: 'Feasibility study prepared by PMC. Documents are available for download.',
-    detailDescription: 'Approved Commercial cum Residential feasibility report for Jai Jawan CHS at P.01, S.17, Vashi.',
+    detailDescription: 'Approved Residential cum Commercial and Commercial cum Residential feasibility reports for Jai Jawan CHS at P.01, S.17, Vashi.',
     downloadLinks: [
+      { name: 'Approved Residential cum Commercial Feasibility Report for Jai Jawan CHS', url: '/docs/Approved_Residential_cum_Commercial_Feasibility_Report_for_Jai_Jawan.pdf' },
       { name: 'Approved Commercial cum Residential Feasibility Report for Jai Jawan CHS', url: '/docs/Approved_Commercial_cum_Residential_Feasibility_Report_for_Jai_Jawan.pdf' },
-      { name: 'Approved Commercial cum Residential Feasibility Report for Jai Jawan CHS (1)', url: '/docs/Approved_Commercial_cum_Residential_Feasibility_Report_for_Jai_Jawan (1).pdf' },
     ],
   },
   { id: 7, step: 7, title: 'Draft Tender Inviting Developer', description: 'Draft tender prepared to invite developers.' },
